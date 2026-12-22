@@ -28,7 +28,23 @@
     "commands": [
       {
         "command": "extension.generateQRCode",
-        "title": "Generate QR Code"
+        "title": "QRCode: Generate QR Code"
+      },
+      {
+        "command": "extension.generateCompressedQRCode",
+        "title": "QRCode: Generate QR Code (Long Text)"
+      },
+      {
+        "command": "extension.decodeCompressedQRCode",
+        "title": "QRCode: Decode Compressed QR Code"
+      },
+      {
+        "command": "extension.decodeQRCodeImageFromClipboard",
+        "title": "QRCode: Decode QR Code Image from Clipboard"
+      },
+      {
+        "command": "extension.decodeCompressedQRCodeImageFromClipboard",
+        "title": "QRCode: Decode Compressed QR Code Image from Clipboard"
       }
     ],
     "menus": {
@@ -51,6 +67,7 @@
   "devDependencies": {
     "@types/glob": "^8.1.0",
     "@types/node": "20.2.5",
+    "@types/pngjs": "^6.0.5",
     "@types/qrcode": "^1.5.1",
     "@types/vscode": "^1.80.0",
     "@typescript-eslint/eslint-plugin": "^5.59.8",
@@ -62,6 +79,8 @@
     "webpack-cli": "^6.0.1"
   },
   "dependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^5.0.0",
     "qrcode": "^1.5.3"
   }
 }
